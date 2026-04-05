@@ -1,0 +1,12 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Build
+target/
+
+# H2 Database
+data/
+
+# Logs
+*.log
